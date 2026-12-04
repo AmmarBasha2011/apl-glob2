@@ -1,0 +1,20 @@
+{
+  "name": "glob2",
+  "package": "glob2",
+  "version": "1.0.0",
+  "title": "مكتبة glob2 — مكتبة glob2 للغة APL للغة APL",
+  "description": "مكتبة glob2 للغة APL. كلمات عربية للغة APL تلف حزمة glob2.",
+  "entry": "glob2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "glob2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "glob2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-glob2"
+}
