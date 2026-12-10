@@ -3,7 +3,7 @@
  "package": "glob2",
  "version": "1.0.0",
  "title": "مكتبة glob2 للغة APL",
- "description": "مكتبة glob2 للغة APL. كلمات عربية للغة APL تلف حزمة glob2.",
+ "description": "مطابقة أسماء الملفات بأنماط متكرّرة بأسماء عربية: الترشيح والتحويل إلى تعبيرات.",
  "entry": "glob2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
